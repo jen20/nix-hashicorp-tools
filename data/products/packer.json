@@ -5,13 +5,13 @@
   "mainProgram": "packer",
   "sourceRepository": "https://github.com/hashicorp/packer",
   "latest": {
-    "aarch64-darwin": "1.16.2",
-    "aarch64-linux": "1.16.2",
-    "armv7l-linux": "1.16.2",
-    "i686-linux": "1.16.2",
-    "powerpc64le-linux": "1.16.2",
-    "x86_64-darwin": "1.16.2",
-    "x86_64-linux": "1.16.2"
+    "aarch64-darwin": "1.16.3",
+    "aarch64-linux": "1.16.3",
+    "armv7l-linux": "1.16.3",
+    "i686-linux": "1.16.3",
+    "powerpc64le-linux": "1.16.3",
+    "x86_64-darwin": "1.16.3",
+    "x86_64-linux": "1.16.3"
   },
   "latestPrerelease": {
     "aarch64-darwin": "1.12.0-alpha1",
@@ -163,7 +163,8 @@
     "1.15.4",
     "1.16.0",
     "1.16.1",
-    "1.16.2"
+    "1.16.2",
+    "1.16.3"
   ],
   "versions": {
     "0.1.0": {
@@ -1083,6 +1084,19 @@
         "powerpc64le-linux": "dd8451f8e32a6ae8d3eea242f1a879f1b3ea46edd8c4b2fc6f48116f5f0ef048",
         "x86_64-darwin": "cca17e6889754c8f6e9d9a2646a9f9cc650a70dfdafc8e7da7e5279977b7d812",
         "x86_64-linux": "abbfe0cf74985084112659b53e3565f264f70a20914c3b7c4f789f54f61c2414"
+      }
+    },
+    "1.16.3": {
+      "prerelease": false,
+      "license": "bsl11",
+      "platforms": {
+        "aarch64-darwin": "ff6184d8c9c633c177d6b6e96965cf735fdfb797d9401d14ab0d7644850a2e08",
+        "aarch64-linux": "47f27ba2f2b313fc259e549d6bf9512b8f2a10fda9fdf4abd6aff8f267e7a032",
+        "armv7l-linux": "99c93e1038dcef631f237451e1be9586312d62567ff5988fc98f0c0f0a5b9b88",
+        "i686-linux": "fb06c0cabb95e5ee53a8e9a63eee84a063d55a8185fd06e9d69be560d0312ea1",
+        "powerpc64le-linux": "ec76dfb0d0af873c7874d1225f6eef8c448f1a4ed8e3d84ce1218534d33acd28",
+        "x86_64-darwin": "b524e8aba9083ecc1945a9c1de28846e141caad36dca8ee6700b24d3bac580b3",
+        "x86_64-linux": "9d625866a239583652e6ea210234abfd6416a27459cd482e5a03a845b9726d6c"
       }
     },
     "1.2.0": {
